@@ -1,0 +1,41 @@
+
+Here are the **most important topics** for the AZ-900: Microsoft Azure Fundamentals certification exam:
+
+### 1. Cloud Concepts
+- **Types of cloud models:** Public, Private, Hybrid
+- **Types of cloud services:** IaaS, PaaS, SaaS
+- **Benefits of cloud computing:** Scalability, Elasticity, Disaster Recovery, Cost Efficiency
+
+### 2. Core Azure Services
+- **Azure regions, availability zones, and resource groups**
+- **Azure compute resources:** Virtual Machines, App Services, Azure Functions, Containers
+- **Azure storage options:** Blob, Disk, File, Queue
+- **Azure networking:** Virtual Network, VPN Gateway, ExpressRoute, Load Balancer
+
+### 3. Security, Privacy, Compliance, and Trust
+- **Azure Security Center**
+- **Azure Defender**
+- **Role-Based Access Control (RBAC)**
+- **Azure Active Directory (AAD)**
+- **Firewalls, Network Security Groups (NSG)**
+- **Compliance terms:** GDPR, ISO, Microsoft Privacy Statement
+
+### 4. Azure Pricing, SLA, and Lifecycle
+- **Azure subscriptions and management groups**
+- **Cost management tools:** Pricing calculator, Total Cost of Ownership (TCO), Azure Advisor
+- **Service Level Agreements (SLAs):** What they are, examples
+- **Resource lifecycle:** Provisioning, Deprovisioning, Automation
+
+### 5. Azure Solutions
+- **IoT, AI, and Big Data services on Azure**
+- **DevOps and monitoring tools**
+- **Migration solutions**
+
+---
+
+**Exam tips:**
+- Focus on understanding concepts, not memorizing technical details.
+- Use Microsoft Learn’s [AZ-900 learning path](https://learn.microsoft.com/en-us/training/paths/azure-fundamentals/).
+- Practice with scenario-based questions.
+
+If you want sample questions, quick revision notes, or detailed explanations of any topic, let me know!
